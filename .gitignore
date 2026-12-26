@@ -1,0 +1,34 @@
+﻿# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Secrets / environment
+backend/config.php
+config/db.php
+config/paystack.php
+config/twelvedata.php
+backend/market/cache/*.json
+.env
+.env.*
+# Database credentials
+config/db.php
+test_connection.php
+config/paystack.php
+
+# Private paid assets (keep .htaccess)
+private_vault/*
+!private_vault/.htaccess
+!private_vault/bots/
+!private_vault/books/
+private_vault/bots/*
+private_vault/books/*
+!private_vault/bots/.gitkeep
+!private_vault/books/.gitkeep
+
+# Dependencies / logs (if added later)
+node_modules/
+vendor/
+*.log
